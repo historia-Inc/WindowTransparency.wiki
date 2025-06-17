@@ -14,3 +14,9 @@ To solve this problem, enable RenderCustomDepthPass.
 Or, if you are using a custom stencil, multiply PostProcessMaterial's Opacity by EmissiveColor.
 
 ![image](https://github.com/user-attachments/assets/26a84de8-8e73-48bf-b1ba-ff0303e7baac)
+
+## Boundaries flicker.
+
+Disable Anti-Aliasing (AA): TAA (Temporal Anti-Aliasing) and TSR (Temporal Super Resolution) in particular cause noticeable flickering at the borders. 
+
+Changing the anti-aliasing method to “None” or “FXAA” in the project settings will improve it to some extent.
